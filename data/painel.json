@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-11-30T20:40-03:00",
+ "gerado_em": "2026-11-30T20:53-03:00",
  "galeto": {
   "periodo": "01/11 a 30/11",
-  "atualizado_em": "2026-11-30T20:40-03:00",
+  "atualizado_em": "2026-11-30T20:53-03:00",
   "lojas": [
    {
     "loja": "L01",
@@ -38,10 +38,10 @@
    },
    {
     "loja": "L09",
-    "inteiros": 513,
+    "inteiros": 514,
     "meios": 14,
-    "galetos": 520.0,
-    "pontos": 1040,
+    "galetos": 521.0,
+    "pontos": 1042,
     "meta": 993
    },
    {
@@ -58,7 +58,7 @@
   "semana": "semana de 30/11",
   "fonte": "notas de entrada (VR)",
   "meta_pct": 0.8,
-  "atualizado_em": "2026-11-30T20:40-03:00",
+  "atualizado_em": "2026-11-30T20:53-03:00",
   "lojas": [
    {
     "loja": "L01",
