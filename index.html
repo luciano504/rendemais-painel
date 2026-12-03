@@ -202,6 +202,19 @@ footer{max-width:1180px;margin:34px auto 0;padding:0 16px;font-size:11.5px;color
 
   <div id="aviso"></div>
 
+  <!-- aviso fixo: rotina das plaquinhas (03/12/2026) -->
+  <div style="margin:0 0 16px;padding:16px 18px;border-radius:12px;background:#c62828;color:#fff;border:3px solid #8e0000">
+    <div style="font-size:19px;font-weight:900;line-height:1.25">PREÇO DA GÔNDOLA = PREÇO DO CAIXA — PLAQUINHAS PENDENTES TODO DIA ÀS 6H</div>
+    <div style="font-size:14px;margin-top:6px;line-height:1.45">
+      Desde 03/12 o app <b>Plaquinhas de Testeira</b> junta tudo o que mudou de preço na loja — fim de oferta, troca feita direto no VR
+      e troca feita pelos nossos apps (Pricing, Horti, Compras) — e mostra uma <b>faixa vermelha com as etiquetas ainda não impressas</b>.
+      Rotina de cada loja: abrir as Plaquinhas às 6h, escolher a loja, clicar em <b>IMPRIMIR AS PENDENTES AGORA</b>, trocar as etiquetas
+      na gôndola e responder OK quando o app perguntar se saíram. A faixa só fica verde quando tudo foi impresso com o preço de hoje.
+    </div>
+    <a class="btn" style="display:inline-block;margin-top:10px;background:#fff;color:#c62828;font-weight:900;text-decoration:none"
+       href="http://rendemaisdns.zapto.org:8086/teste/plaquinhas.html" target="_blank" rel="noopener">Abrir Plaquinhas (só na rede da loja)</a>
+  </div>
+
   <h2 class="sec">Hoje na rede</h2>
   <div class="tiles" id="kpis"></div>
 
@@ -277,7 +290,7 @@ const APPS = [
    desc:"Contribuição de 1% das compras anuais dos fornecedores para a festa de Aniversário: carta oficial com assinatura em PDF, reunião de negociação com agenda, criação do acesso ao Portal do Fornecedor (com envio por WhatsApp) e recebimentos por boleto, PIX ou bonificação, com senha.",
    tag:"no servidor do VR", estado:"rede interna"},
   {ico:"🏷️", nome:"Plaquinhas de Testeira", url:"http://rendemaisdns.zapto.org:8086/teste/plaquinhas.html",
-   desc:"Etiquetas de preço na impressora térmica, cortadas uma a uma: promoções que terminaram e voltaram ao preço normal, bipagem por leitor ou pela câmera do celular, fila compartilhada entre aparelhos, código de barras e de/por quando o item está em oferta.",
+   desc:"Etiquetas de preço na impressora térmica, cortadas uma a uma. Mostra em faixa vermelha as etiquetas pendentes da loja: tudo que mudou de preço (fim de oferta, troca no VR e troca pelos nossos apps) e ainda não foi impresso com o preço de hoje. Também: bipagem por leitor ou pela câmera do celular, fila compartilhada entre aparelhos, código de barras e de/por quando o item está em oferta.",
    tag:"no servidor do VR", estado:"rede interna"},
   {ico:"🥬", quebra:1, nome:"Horti", url:"http://rendemaisdns.zapto.org:8086/teste/horti.html",
    desc:"Sugestão e pedido diário de hortifrúti, com DDV e calendário de compra por dia da semana.",
