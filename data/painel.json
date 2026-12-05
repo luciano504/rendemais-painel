@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-04T16:33-03:00",
+ "gerado_em": "2026-12-05T01:01-03:00",
  "galeto": {
-  "periodo": "01/12 a 04/12",
-  "atualizado_em": "2026-12-04T16:33-03:00",
+  "periodo": "01/12 a 05/12",
+  "atualizado_em": "2026-12-05T01:01-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "inteiros": 94,
-    "meios": 113,
-    "galetos": 150.5,
-    "pontos": 301,
+    "inteiros": 100,
+    "meios": 122,
+    "galetos": 161.0,
+    "pontos": 322,
     "meta": 4111
    },
    {
@@ -30,18 +30,18 @@
    },
    {
     "loja": "L09",
-    "inteiros": 42,
+    "inteiros": 44,
     "meios": 7,
-    "galetos": 45.5,
-    "pontos": 91,
+    "galetos": 47.5,
+    "pontos": 95,
     "meta": 1146
    },
    {
     "loja": "L08",
-    "inteiros": 24,
+    "inteiros": 25,
     "meios": 15,
-    "galetos": 31.5,
-    "pontos": 63,
+    "galetos": 32.5,
+    "pontos": 65,
     "meta": 1085
    },
    {
@@ -58,43 +58,43 @@
   "semana": "semana de 30/11",
   "fonte": "notas de entrada (VR)",
   "meta_pct": 0.8,
-  "atualizado_em": "2026-12-04T16:33-03:00",
+  "atualizado_em": "2026-12-05T01:01-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "coletado": 1297,
-    "esperado": 1673,
-    "pct": 0.7753
+    "coletado": 1319,
+    "esperado": 1674,
+    "pct": 0.7879
    },
    {
     "loja": "L02",
     "coletado": 793,
-    "esperado": 942,
-    "pct": 0.8418
+    "esperado": 936,
+    "pct": 0.8472
    },
    {
     "loja": "L03",
-    "coletado": 924,
-    "esperado": 1105,
-    "pct": 0.8362
+    "coletado": 936,
+    "esperado": 1117,
+    "pct": 0.838
    },
    {
     "loja": "L05",
-    "coletado": 887,
-    "esperado": 1106,
-    "pct": 0.802
+    "coletado": 905,
+    "esperado": 1108,
+    "pct": 0.8168
    },
    {
     "loja": "L08",
-    "coletado": 871,
+    "coletado": 957,
     "esperado": 1158,
-    "pct": 0.7522
+    "pct": 0.8264
    },
    {
     "loja": "L09",
-    "coletado": 955,
+    "coletado": 1007,
     "esperado": 1279,
-    "pct": 0.7467
+    "pct": 0.7873
    }
   ],
   "anterior": {
