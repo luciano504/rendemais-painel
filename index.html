@@ -233,6 +233,9 @@ footer{max-width:1180px;margin:34px auto 0;padding:0 16px;font-size:11.5px;color
   <div class="card" id="cPerdas"></div>
   <div class="grid-apps" id="gQuebra" style="margin-top:12px"></div>
 
+  <h2 class="sec">Marketing</h2>
+  <div class="grid-apps" id="gMkt"></div>
+
   <h2 class="sec">Arquivos do dia</h2>
   <div class="card" id="cArquivos"></div>
 
@@ -292,7 +295,7 @@ const APPS = [
   {ico:"🎉", nome:"Festa de Aniversário — Fornecedores", url:"http://rendemaisdns.zapto.org:8086/teste/festa.html",
    desc:"Contribuição de 1% das compras anuais dos fornecedores para a festa de Aniversário: carta oficial com assinatura em PDF, reunião de negociação com agenda, criação do acesso ao Portal do Fornecedor (com envio por WhatsApp) e recebimentos por boleto, PIX ou bonificação, com senha.",
    tag:"no servidor do VR", estado:"rede interna"},
-  {ico:"🏷️", nome:"Plaquinhas de Testeira", url:"http://rendemaisdns.zapto.org:8086/teste/plaquinhas.html",
+  {ico:"🏷️", mkt:1, nome:"Plaquinhas de Testeira", url:"http://rendemaisdns.zapto.org:8086/teste/plaquinhas.html",
    desc:"Etiquetas de preço na impressora térmica, cortadas uma a uma. Mostra em faixa vermelha as etiquetas pendentes da loja: tudo que mudou de preço (fim de oferta, troca no VR e troca pelos nossos apps) e ainda não foi impresso com o preço de hoje. Também: bipagem por leitor ou pela câmera do celular, fila compartilhada entre aparelhos, código de barras e de/por quando o item está em oferta.",
    tag:"no servidor do VR", estado:"rede interna"},
   {ico:"🥬", quebra:1, nome:"Horti", url:"http://rendemaisdns.zapto.org:8086/teste/horti.html",
@@ -328,9 +331,12 @@ const APPS = [
   {ico:"🥩", quebra:1, nome:"Sobra do Açougue", url:"http://rendemaisdns.zapto.org:8086/teste/sobra.html",
    desc:"Quanto de cada peça vira sobra (moída, cubos, osso) por loja, contra um teto (padrão 10%) e a melhor loja da rede. Custo perdido, tendência de 8 semanas, lançamentos de transformação suspeitos e a folha de cobrança da loja para imprimir.",
    tag:"no servidor do VR", estado:"rede interna"},
-  {ico:"🏷️", nome:"Placas de Oferta", url:"https://luciano504.github.io/placas/",
+  {ico:"📺", mkt:1, nome:"Canal Rende Mais", url:"http://rendemaisdns.zapto.org:8086/teste/canal.html",
+   desc:"As promoções do dia nas smart TVs da loja, com foto, de/por, narração e música. Lê as mesmas ofertas das Placas e troca a programação sozinho: campanha do dia primeiro, depois Oferta da Semana ou do Fim de Semana, Ofertas Especiais e Mais Ofertas. Piloto na L01 Veneza; preparado às 20h40 e conferido às 6h10.",
+   tag:"no servidor do VR · TVs da loja", estado:"rede interna"},
+  {ico:"🏷️", mkt:1, nome:"Placas de Oferta", url:"https://luciano504.github.io/placas/",
    desc:"Impressão das placas de/por da semana em A2/A3/A4/A5, por loja e seção, com galeria de artes e combos “Quarta é 10”.",
-   tag:"PWA · dados do VR 2×/dia", estado:"no ar"},
+   tag:"PWA · dados do VR de hora em hora", estado:"no ar"},
   {ico:"🔎", nome:"Ronda de Preços", url:"https://luciano504.github.io/ronda/",
    desc:"Coleta de preço na gôndola do concorrente: escolhe loja e concorrente, bipa ou digita o código e anota a etiqueta. É o que alimenta o Pricing.",
    tag:"PWA · celular na rua", estado:"no ar"},
@@ -1097,7 +1103,10 @@ function apps(){
   /* apps de controle e redução de quebra ficam juntos na seção de quebras */
   const ordQ = ["Resultado Real","Perdas Rende Mais","Data Crítica","Sobra do Açougue","Horti","Aves Resfriadas"];
   $("gQuebra").innerHTML = APPS.filter(a=>a.quebra).sort((a,b)=>ordQ.indexOf(a.nome)-ordQ.indexOf(b.nome)).map(cardApp).join("");
-  $("gApps").innerHTML = APPS.filter(a=>!a.quebra).map(cardApp).join("");
+  /* comunicação de oferta na loja: TV, placa e testeira */
+  const ordM = ["Canal Rende Mais","Placas de Oferta","Plaquinhas de Testeira"];
+  $("gMkt").innerHTML = APPS.filter(a=>a.mkt).sort((a,b)=>ordM.indexOf(a.nome)-ordM.indexOf(b.nome)).map(cardApp).join("");
+  $("gApps").innerHTML = APPS.filter(a=>!a.quebra && !a.mkt).map(cardApp).join("");
   $("gSist").innerHTML = SISTEMAS.map(cardApp).join("");
   $("ftGer").textContent = D.erros.length ? " · falha ao ler: "+D.erros.join(", ") : "";
 }
