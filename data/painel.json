@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-17T14:01-03:00",
+ "gerado_em": "2026-12-17T19:38-03:00",
  "galeto": {
   "periodo": "01/12 a 17/12",
-  "atualizado_em": "2026-12-17T14:01-03:00",
+  "atualizado_em": "2026-12-17T19:38-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "inteiros": 817,
-    "meios": 447,
-    "galetos": 1040.5,
-    "pontos": 2081,
+    "inteiros": 826,
+    "meios": 457,
+    "galetos": 1054.5,
+    "pontos": 2109,
     "meta": 4111
    },
    {
@@ -30,26 +30,26 @@
    },
    {
     "loja": "L09",
-    "inteiros": 336,
+    "inteiros": 337,
     "meios": 19,
-    "galetos": 345.5,
-    "pontos": 691,
+    "galetos": 346.5,
+    "pontos": 693,
     "meta": 1146
    },
    {
     "loja": "L05",
-    "inteiros": 295,
+    "inteiros": 296,
     "meios": 13,
-    "galetos": 301.5,
-    "pontos": 603,
+    "galetos": 302.5,
+    "pontos": 605,
     "meta": 1286
    },
    {
     "loja": "L08",
-    "inteiros": 200,
-    "meios": 91,
-    "galetos": 245.5,
-    "pontos": 491,
+    "inteiros": 204,
+    "meios": 92,
+    "galetos": 250.0,
+    "pontos": 500,
     "meta": 1085
    }
   ]
@@ -58,43 +58,43 @@
   "semana": "semana de 14/12",
   "fonte": "notas de entrada (VR)",
   "meta_pct": 0.8,
-  "atualizado_em": "2026-12-17T14:01-03:00",
+  "atualizado_em": "2026-12-17T19:38-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "coletado": 494,
-    "esperado": 1054,
-    "pct": 0.4687
+    "coletado": 543,
+    "esperado": 1088,
+    "pct": 0.4991
    },
    {
     "loja": "L02",
-    "coletado": 378,
-    "esperado": 530,
-    "pct": 0.7132
+    "coletado": 428,
+    "esperado": 554,
+    "pct": 0.7726
    },
    {
     "loja": "L03",
-    "coletado": 469,
-    "esperado": 586,
-    "pct": 0.8003
+    "coletado": 541,
+    "esperado": 690,
+    "pct": 0.7841
    },
    {
     "loja": "L05",
-    "coletado": 572,
-    "esperado": 842,
-    "pct": 0.6793
+    "coletado": 587,
+    "esperado": 858,
+    "pct": 0.6841
    },
    {
     "loja": "L08",
-    "coletado": 548,
-    "esperado": 731,
-    "pct": 0.7497
+    "coletado": 581,
+    "esperado": 802,
+    "pct": 0.7244
    },
    {
     "loja": "L09",
-    "coletado": 417,
-    "esperado": 690,
-    "pct": 0.6043
+    "coletado": 449,
+    "esperado": 714,
+    "pct": 0.6289
    }
   ],
   "anterior": {
