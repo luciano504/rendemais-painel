@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-16T17:07-03:00",
+ "gerado_em": "2026-12-16T23:57-03:00",
  "galeto": {
   "periodo": "01/12 a 16/12",
-  "atualizado_em": "2026-12-16T17:07-03:00",
+  "atualizado_em": "2026-12-16T23:57-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "inteiros": 801,
-    "meios": 424,
-    "galetos": 1013.0,
-    "pontos": 2026,
+    "inteiros": 805,
+    "meios": 436,
+    "galetos": 1023.0,
+    "pontos": 2046,
     "meta": 4111
    },
    {
@@ -23,9 +23,9 @@
    {
     "loja": "L03",
     "inteiros": 338,
-    "meios": 130,
-    "galetos": 403.0,
-    "pontos": 806,
+    "meios": 132,
+    "galetos": 404.0,
+    "pontos": 808,
     "meta": 1669
    },
    {
@@ -46,10 +46,10 @@
    },
    {
     "loja": "L08",
-    "inteiros": 192,
+    "inteiros": 193,
     "meios": 88,
-    "galetos": 236.0,
-    "pontos": 472,
+    "galetos": 237.0,
+    "pontos": 474,
     "meta": 1085
    }
   ]
@@ -58,7 +58,7 @@
   "semana": "semana de 14/12",
   "fonte": "notas de entrada (VR)",
   "meta_pct": 0.8,
-  "atualizado_em": "2026-12-16T17:07-03:00",
+  "atualizado_em": "2026-12-16T23:57-03:00",
   "lojas": [
    {
     "loja": "L01",
@@ -68,9 +68,9 @@
    },
    {
     "loja": "L02",
-    "coletado": 333,
-    "esperado": 434,
-    "pct": 0.7673
+    "coletado": 340,
+    "esperado": 441,
+    "pct": 0.771
    },
    {
     "loja": "L03",
@@ -81,8 +81,8 @@
    {
     "loja": "L05",
     "coletado": 414,
-    "esperado": 754,
-    "pct": 0.5491
+    "esperado": 761,
+    "pct": 0.544
    },
    {
     "loja": "L08",
