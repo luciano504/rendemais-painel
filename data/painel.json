@@ -1,31 +1,31 @@
 {
- "gerado_em": "2026-12-17T22:54-03:00",
+ "gerado_em": "2026-12-18T13:32-03:00",
  "galeto": {
-  "periodo": "01/12 a 17/12",
-  "atualizado_em": "2026-12-17T22:54-03:00",
+  "periodo": "01/12 a 18/12",
+  "atualizado_em": "2026-12-18T13:32-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "inteiros": 826,
-    "meios": 457,
-    "galetos": 1054.5,
-    "pontos": 2109,
+    "inteiros": 865,
+    "meios": 470,
+    "galetos": 1100.0,
+    "pontos": 2200,
     "meta": 4111
    },
    {
     "loja": "L02",
-    "inteiros": 402,
-    "meios": 57,
-    "galetos": 430.5,
-    "pontos": 861,
+    "inteiros": 414,
+    "meios": 60,
+    "galetos": 444.0,
+    "pontos": 888,
     "meta": 1561
    },
    {
     "loja": "L03",
-    "inteiros": 354,
-    "meios": 145,
-    "galetos": 426.5,
-    "pontos": 853,
+    "inteiros": 369,
+    "meios": 150,
+    "galetos": 444.0,
+    "pontos": 888,
     "meta": 1669
    },
    {
@@ -38,18 +38,18 @@
    },
    {
     "loja": "L05",
-    "inteiros": 296,
-    "meios": 13,
-    "galetos": 302.5,
-    "pontos": 605,
+    "inteiros": 303,
+    "meios": 15,
+    "galetos": 310.5,
+    "pontos": 621,
     "meta": 1286
    },
    {
     "loja": "L08",
-    "inteiros": 204,
-    "meios": 92,
-    "galetos": 250.0,
-    "pontos": 500,
+    "inteiros": 223,
+    "meios": 100,
+    "galetos": 273.0,
+    "pontos": 546,
     "meta": 1085
    }
   ]
@@ -58,43 +58,43 @@
   "semana": "semana de 14/12",
   "fonte": "notas de entrada (VR)",
   "meta_pct": 0.8,
-  "atualizado_em": "2026-12-17T22:54-03:00",
+  "atualizado_em": "2026-12-18T13:32-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "coletado": 543,
-    "esperado": 1088,
-    "pct": 0.4991
+    "coletado": 661,
+    "esperado": 1535,
+    "pct": 0.4306
    },
    {
     "loja": "L02",
-    "coletado": 428,
-    "esperado": 554,
-    "pct": 0.7726
+    "coletado": 507,
+    "esperado": 657,
+    "pct": 0.7717
    },
    {
     "loja": "L03",
-    "coletado": 541,
-    "esperado": 690,
-    "pct": 0.7841
+    "coletado": 622,
+    "esperado": 833,
+    "pct": 0.7467
    },
    {
     "loja": "L05",
-    "coletado": 587,
-    "esperado": 858,
-    "pct": 0.6841
+    "coletado": 619,
+    "esperado": 953,
+    "pct": 0.6495
    },
    {
     "loja": "L08",
-    "coletado": 581,
-    "esperado": 802,
-    "pct": 0.7244
+    "coletado": 673,
+    "esperado": 939,
+    "pct": 0.7167
    },
    {
     "loja": "L09",
-    "coletado": 449,
-    "esperado": 714,
-    "pct": 0.6289
+    "coletado": 540,
+    "esperado": 971,
+    "pct": 0.5561
    }
   ],
   "anterior": {
@@ -147,24 +147,24 @@
    "id": "estoque_parado",
    "titulo": "Mercadoria sem venda",
    "arquivo": "data/estoque_parado.xlsx",
-   "atualizado_em": "2026-12-17T14:01-03:00",
-   "linhas": 1824,
-   "origem": "estoque_parado_20261217.xlsx"
+   "atualizado_em": "2026-12-18T13:32-03:00",
+   "linhas": 1917,
+   "origem": "estoque_parado_20261218.xlsx"
   },
   {
    "id": "transferencias",
    "titulo": "Transferências sugeridas",
    "arquivo": "data/transferencias.xlsx",
-   "atualizado_em": "2026-12-17T14:01-03:00",
-   "linhas": 3487,
-   "origem": "transferencias_20261217.xlsx"
+   "atualizado_em": "2026-12-18T13:32-03:00",
+   "linhas": 3516,
+   "origem": "transferencias_20261218.xlsx"
   },
   {
    "id": "categorias",
    "titulo": "Categorias (mês corrente)",
    "arquivo": "data/categorias.xlsx",
-   "atualizado_em": "2026-12-17T14:01-03:00",
-   "linhas": 911,
+   "atualizado_em": "2026-12-18T13:32-03:00",
+   "linhas": 912,
    "origem": "categorias_01122026.xlsx"
   }
  ],
