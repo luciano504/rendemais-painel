@@ -1,15 +1,15 @@
 {
- "gerado_em": "2026-12-20T22:46-03:00",
+ "gerado_em": "2026-12-21T17:08-03:00",
  "galeto": {
-  "periodo": "01/12 a 20/12",
-  "atualizado_em": "2026-12-20T22:46-03:00",
+  "periodo": "01/12 a 21/12",
+  "atualizado_em": "2026-12-21T17:08-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "inteiros": 1076,
-    "meios": 546,
-    "galetos": 1349.0,
-    "pontos": 2698,
+    "inteiros": 1109,
+    "meios": 563,
+    "galetos": 1390.5,
+    "pontos": 2781,
     "meta": 4111
    },
    {
@@ -30,114 +30,114 @@
    },
    {
     "loja": "L05",
-    "inteiros": 410,
-    "meios": 17,
-    "galetos": 418.5,
-    "pontos": 837,
+    "inteiros": 412,
+    "meios": 18,
+    "galetos": 421.0,
+    "pontos": 842,
     "meta": 1286
    },
    {
     "loja": "L09",
-    "inteiros": 382,
-    "meios": 21,
-    "galetos": 392.5,
-    "pontos": 785,
+    "inteiros": 397,
+    "meios": 23,
+    "galetos": 408.5,
+    "pontos": 817,
     "meta": 1146
    },
    {
     "loja": "L08",
-    "inteiros": 275,
-    "meios": 119,
-    "galetos": 334.5,
-    "pontos": 669,
+    "inteiros": 281,
+    "meios": 120,
+    "galetos": 341.0,
+    "pontos": 682,
     "meta": 1085
    }
   ]
  },
  "medidor": {
-  "semana": "semana de 14/12",
+  "semana": "semana de 21/12",
   "fonte": "notas de entrada (VR)",
   "meta_pct": 0.8,
-  "atualizado_em": "2026-12-20T22:46-03:00",
+  "atualizado_em": "2026-12-21T17:08-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "coletado": 784,
-    "esperado": 1408,
-    "pct": 0.5568
+    "coletado": 247,
+    "esperado": 554,
+    "pct": 0.4458
    },
    {
     "loja": "L02",
-    "coletado": 515,
-    "esperado": 700,
-    "pct": 0.7357
+    "coletado": 100,
+    "esperado": 183,
+    "pct": 0.5464
    },
    {
     "loja": "L03",
-    "coletado": 709,
-    "esperado": 877,
-    "pct": 0.8084
+    "coletado": 101,
+    "esperado": 139,
+    "pct": 0.7266
    },
    {
     "loja": "L05",
-    "coletado": 668,
-    "esperado": 1013,
-    "pct": 0.6594
+    "coletado": 201,
+    "esperado": 265,
+    "pct": 0.7585
    },
    {
     "loja": "L08",
-    "coletado": 741,
-    "esperado": 1102,
-    "pct": 0.6724
+    "coletado": 224,
+    "esperado": 342,
+    "pct": 0.655
    },
    {
     "loja": "L09",
-    "coletado": 706,
-    "esperado": 1057,
-    "pct": 0.6679
+    "coletado": 180,
+    "esperado": 240,
+    "pct": 0.75
    }
   ],
   "anterior": {
-   "semana": "07/12",
-   "itens": 5150,
-   "coletado": 3414,
-   "pct": 0.6629,
+   "semana": "14/12",
+   "itens": 6141,
+   "coletado": 4133,
+   "pct": 0.673,
    "lojas": [
     {
      "loja": "L01",
-     "coletado": 605,
-     "esperado": 999,
-     "pct": 0.6056
+     "coletado": 784,
+     "esperado": 1408,
+     "pct": 0.5568
     },
     {
      "loja": "L02",
-     "coletado": 457,
-     "esperado": 681,
-     "pct": 0.6711
+     "coletado": 515,
+     "esperado": 700,
+     "pct": 0.7357
     },
     {
      "loja": "L03",
-     "coletado": 480,
-     "esperado": 616,
-     "pct": 0.7792
+     "coletado": 709,
+     "esperado": 861,
+     "pct": 0.8235
     },
     {
      "loja": "L05",
-     "coletado": 566,
-     "esperado": 830,
-     "pct": 0.6819
+     "coletado": 668,
+     "esperado": 1013,
+     "pct": 0.6594
     },
     {
      "loja": "L08",
-     "coletado": 676,
-     "esperado": 1022,
-     "pct": 0.6614
+     "coletado": 751,
+     "esperado": 1102,
+     "pct": 0.6815
     },
     {
      "loja": "L09",
-     "coletado": 630,
-     "esperado": 1002,
-     "pct": 0.6287
+     "coletado": 706,
+     "esperado": 1057,
+     "pct": 0.6679
     }
    ]
   }
@@ -147,24 +147,24 @@
    "id": "estoque_parado",
    "titulo": "Mercadoria sem venda",
    "arquivo": "data/estoque_parado.xlsx",
-   "atualizado_em": "2026-12-18T13:32-03:00",
-   "linhas": 1917,
-   "origem": "estoque_parado_20261218.xlsx"
+   "atualizado_em": "2026-12-21T17:08-03:00",
+   "linhas": 1728,
+   "origem": "estoque_parado_20261221.xlsx"
   },
   {
    "id": "transferencias",
    "titulo": "Transferências sugeridas",
    "arquivo": "data/transferencias.xlsx",
-   "atualizado_em": "2026-12-18T13:32-03:00",
-   "linhas": 3516,
-   "origem": "transferencias_20261218.xlsx"
+   "atualizado_em": "2026-12-21T17:08-03:00",
+   "linhas": 3505,
+   "origem": "transferencias_20261221.xlsx"
   },
   {
    "id": "categorias",
    "titulo": "Categorias (mês corrente)",
    "arquivo": "data/categorias.xlsx",
-   "atualizado_em": "2026-12-18T13:32-03:00",
-   "linhas": 912,
+   "atualizado_em": "2026-12-21T17:08-03:00",
+   "linhas": 926,
    "origem": "categorias_01122026.xlsx"
   }
  ],
