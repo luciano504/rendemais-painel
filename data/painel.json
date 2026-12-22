@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-22T14:49-03:00",
+ "gerado_em": "2026-12-22T20:38-03:00",
  "galeto": {
   "periodo": "01/12 a 22/12",
-  "atualizado_em": "2026-12-22T14:49-03:00",
+  "atualizado_em": "2026-12-22T20:38-03:00",
   "lojas": [
    {
     "loja": "L01",
@@ -22,10 +22,10 @@
    },
    {
     "loja": "L03",
-    "inteiros": 464,
+    "inteiros": 465,
     "meios": 173,
-    "galetos": 550.5,
-    "pontos": 1101,
+    "galetos": 551.5,
+    "pontos": 1103,
     "meta": 1669
    },
    {
@@ -38,18 +38,18 @@
    },
    {
     "loja": "L09",
-    "inteiros": 410,
+    "inteiros": 413,
     "meios": 25,
-    "galetos": 422.5,
-    "pontos": 845,
+    "galetos": 425.5,
+    "pontos": 851,
     "meta": 1146
    },
    {
     "loja": "L08",
-    "inteiros": 292,
-    "meios": 125,
-    "galetos": 354.5,
-    "pontos": 709,
+    "inteiros": 293,
+    "meios": 126,
+    "galetos": 356.0,
+    "pontos": 712,
     "meta": 1085
    }
   ]
@@ -58,43 +58,43 @@
   "semana": "semana de 21/12",
   "fonte": "notas de entrada (VR)",
   "meta_pct": 0.8,
-  "atualizado_em": "2026-12-22T14:49-03:00",
+  "atualizado_em": "2026-12-22T20:38-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "coletado": 513,
-    "esperado": 715,
-    "pct": 0.7175
+    "coletado": 589,
+    "esperado": 870,
+    "pct": 0.677
    },
    {
     "loja": "L02",
-    "coletado": 183,
-    "esperado": 239,
-    "pct": 0.7657
+    "coletado": 254,
+    "esperado": 324,
+    "pct": 0.784
    },
    {
     "loja": "L03",
-    "coletado": 148,
-    "esperado": 670,
-    "pct": 0.2209
+    "coletado": 545,
+    "esperado": 703,
+    "pct": 0.7752
    },
    {
     "loja": "L05",
-    "coletado": 312,
-    "esperado": 443,
-    "pct": 0.7043
+    "coletado": 343,
+    "esperado": 459,
+    "pct": 0.7473
    },
    {
     "loja": "L08",
-    "coletado": 328,
-    "esperado": 489,
-    "pct": 0.6708
+    "coletado": 527,
+    "esperado": 688,
+    "pct": 0.766
    },
    {
     "loja": "L09",
-    "coletado": 274,
-    "esperado": 435,
-    "pct": 0.6299
+    "coletado": 344,
+    "esperado": 483,
+    "pct": 0.7122
    }
   ],
   "anterior": {
