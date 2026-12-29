@@ -1,55 +1,55 @@
 {
- "gerado_em": "2026-12-29T01:32-03:00",
+ "gerado_em": "2026-12-29T15:23-03:00",
  "galeto": {
   "periodo": "01/12 a 29/12",
-  "atualizado_em": "2026-12-29T01:32-03:00",
+  "atualizado_em": "2026-12-29T15:23-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "inteiros": 1667,
-    "meios": 714,
-    "galetos": 2024.0,
-    "pontos": 4048,
+    "inteiros": 1692,
+    "meios": 729,
+    "galetos": 2056.5,
+    "pontos": 4113,
     "meta": 4111
    },
    {
     "loja": "L03",
-    "inteiros": 724,
-    "meios": 195,
-    "galetos": 821.5,
-    "pontos": 1643,
+    "inteiros": 731,
+    "meios": 202,
+    "galetos": 832.0,
+    "pontos": 1664,
     "meta": 1669
    },
    {
     "loja": "L02",
-    "inteiros": 770,
-    "meios": 83,
-    "galetos": 811.5,
-    "pontos": 1623,
+    "inteiros": 773,
+    "meios": 84,
+    "galetos": 815.0,
+    "pontos": 1630,
     "meta": 1561
    },
    {
     "loja": "L09",
-    "inteiros": 610,
+    "inteiros": 616,
     "meios": 37,
-    "galetos": 628.5,
-    "pontos": 1257,
+    "galetos": 634.5,
+    "pontos": 1269,
     "meta": 1146
    },
    {
     "loja": "L05",
-    "inteiros": 576,
+    "inteiros": 580,
     "meios": 31,
-    "galetos": 591.5,
-    "pontos": 1183,
+    "galetos": 595.5,
+    "pontos": 1191,
     "meta": 1286
    },
    {
     "loja": "L08",
-    "inteiros": 434,
-    "meios": 160,
-    "galetos": 514.0,
-    "pontos": 1028,
+    "inteiros": 441,
+    "meios": 164,
+    "galetos": 523.0,
+    "pontos": 1046,
     "meta": 1085
    }
   ]
@@ -58,50 +58,50 @@
   "semana": "semana de 28/12",
   "fonte": "notas de entrada (VR)",
   "meta_pct": 0.8,
-  "atualizado_em": "2026-12-29T01:32-03:00",
+  "atualizado_em": "2026-12-29T15:23-03:00",
   "lojas": [
    {
     "loja": "L01",
-    "coletado": 175,
-    "esperado": 312,
-    "pct": 0.5609
+    "coletado": 365,
+    "esperado": 573,
+    "pct": 0.637
    },
    {
     "loja": "L02",
-    "coletado": 324,
-    "esperado": 401,
-    "pct": 0.808
+    "coletado": 420,
+    "esperado": 509,
+    "pct": 0.8251
    },
    {
     "loja": "L03",
-    "coletado": 154,
-    "esperado": 196,
-    "pct": 0.7857
+    "coletado": 237,
+    "esperado": 325,
+    "pct": 0.7292
    },
    {
     "loja": "L05",
-    "coletado": 317,
-    "esperado": 380,
-    "pct": 0.8342
+    "coletado": 508,
+    "esperado": 638,
+    "pct": 0.7962
    },
    {
     "loja": "L08",
-    "coletado": 187,
-    "esperado": 307,
-    "pct": 0.6091
+    "coletado": 362,
+    "esperado": 566,
+    "pct": 0.6396
    },
    {
     "loja": "L09",
-    "coletado": 74,
-    "esperado": 198,
-    "pct": 0.3737
+    "coletado": 256,
+    "esperado": 555,
+    "pct": 0.4613
    }
   ],
   "anterior": {
    "semana": "21/12",
-   "itens": 6612,
+   "itens": 6476,
    "coletado": 4947,
-   "pct": 0.7482,
+   "pct": 0.7639,
    "lojas": [
     {
      "loja": "L01",
@@ -118,14 +118,14 @@
     {
      "loja": "L03",
      "coletado": 934,
-     "esperado": 1110,
-     "pct": 0.8414
+     "esperado": 1103,
+     "pct": 0.8468
     },
     {
      "loja": "L05",
      "coletado": 588,
-     "esperado": 918,
-     "pct": 0.6405
+     "esperado": 789,
+     "pct": 0.7452
     },
     {
      "loja": "L08",
@@ -147,24 +147,24 @@
    "id": "estoque_parado",
    "titulo": "Mercadoria sem venda",
    "arquivo": "data/estoque_parado.xlsx",
-   "atualizado_em": "2026-12-28T18:15-03:00",
-   "linhas": 1641,
-   "origem": "estoque_parado_20261228.xlsx"
+   "atualizado_em": "2026-12-29T15:23-03:00",
+   "linhas": 1755,
+   "origem": "estoque_parado_20261229.xlsx"
   },
   {
    "id": "transferencias",
    "titulo": "Transferências sugeridas",
    "arquivo": "data/transferencias.xlsx",
-   "atualizado_em": "2026-12-28T18:15-03:00",
-   "linhas": 3245,
-   "origem": "transferencias_20261228.xlsx"
+   "atualizado_em": "2026-12-29T15:23-03:00",
+   "linhas": 3254,
+   "origem": "transferencias_20261229.xlsx"
   },
   {
    "id": "categorias",
    "titulo": "Categorias (mês corrente)",
    "arquivo": "data/categorias.xlsx",
-   "atualizado_em": "2026-12-28T18:15-03:00",
-   "linhas": 949,
+   "atualizado_em": "2026-12-29T15:23-03:00",
+   "linhas": 946,
    "origem": "categorias_01122026.xlsx"
   }
  ],
